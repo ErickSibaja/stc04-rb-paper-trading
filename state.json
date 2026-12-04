@@ -570,9 +570,44 @@
           }
         },
         "timestamp": "1796247778738"
+      },
+      {
+        "candle_ms": 1796342400000,
+        "drawdown_pct": "0E-8",
+        "equity": "10000.00000000",
+        "fills": 0,
+        "missing_session_dates_utc": [
+          "2026-12-03"
+        ],
+        "observed_at_ms": 1796346791851,
+        "reference_prices": {
+          "BTCUSDT": "53278.58000000",
+          "ETHUSDT": "1615.88000000"
+        },
+        "signals": {
+          "BTCUSDT": {
+            "above_sma200": false,
+            "close": "52853.16000000",
+            "eligible": false,
+            "momentum60_pct": "-38.91926499479949150583612620",
+            "positive_momentum60": false,
+            "reason": "below_or_equal_sma200_and_nonpositive_momentum60",
+            "sma200": "71245.27865000"
+          },
+          "ETHUSDT": {
+            "above_sma200": false,
+            "close": "1614.46000000",
+            "eligible": false,
+            "momentum60_pct": "-40.79591043440633090570382920",
+            "positive_momentum60": false,
+            "reason": "below_or_equal_sma200_and_nonpositive_momentum60",
+            "sma200": "2090.60985000"
+          }
+        },
+        "timestamp": "1796346791851"
       }
     ],
-    "last_candle_ms": 1796169600000,
+    "last_candle_ms": 1796342400000,
     "peak_equity": "10000",
     "qty": {
       "BTCUSDT": "0",
@@ -593,6 +628,16 @@
         "observed_at_ms": 1795398022625,
         "previous_state_blob_sha": "b2c1694cae49ef29742a5fdd4765fc5cc3d00fe2",
         "resumed_session_date_utc": "2026-11-23",
+        "type": "EXPLICIT_RESUME_NO_BACKFILL"
+      },
+      {
+        "missing_session_dates_utc": [
+          "2026-12-03"
+        ],
+        "note": "No observations or trades reconstructed for omitted sessions; returns span an interruption.",
+        "observed_at_ms": 1796346791851,
+        "previous_state_blob_sha": "3db372a2e6fe3325181718b8bef57e861e2161a6",
+        "resumed_session_date_utc": "2026-12-04",
         "type": "EXPLICIT_RESUME_NO_BACKFILL"
       }
     ],
