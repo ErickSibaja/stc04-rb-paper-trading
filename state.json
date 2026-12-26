@@ -1277,9 +1277,41 @@
           }
         },
         "timestamp": "1798179936758"
+      },
+      {
+        "candle_ms": 1798243200000,
+        "drawdown_pct": "0E-8",
+        "equity": "10000.00000000",
+        "fills": 0,
+        "observed_at_ms": 1798265553648,
+        "reference_prices": {
+          "BTCUSDT": "49013.13000000",
+          "ETHUSDT": "1561.18000000"
+        },
+        "signals": {
+          "BTCUSDT": {
+            "above_sma200": false,
+            "close": "49907.12000000",
+            "eligible": false,
+            "momentum60_pct": "-37.73328595583112582120449314",
+            "positive_momentum60": false,
+            "reason": "below_or_equal_sma200_and_nonpositive_momentum60",
+            "sma200": "68502.81995000"
+          },
+          "ETHUSDT": {
+            "above_sma200": false,
+            "close": "1589.23000000",
+            "eligible": false,
+            "momentum60_pct": "-31.63278914198447011249489148",
+            "positive_momentum60": false,
+            "reason": "below_or_equal_sma200_and_nonpositive_momentum60",
+            "sma200": "2036.82545000"
+          }
+        },
+        "timestamp": "1798265553648"
       }
     ],
-    "last_candle_ms": 1798156800000,
+    "last_candle_ms": 1798243200000,
     "peak_equity": "10000",
     "qty": {
       "BTCUSDT": "0",
